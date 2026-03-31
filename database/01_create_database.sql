@@ -1,0 +1,2 @@
+CREATE DATABASE campus_event_management;
+USE campus_event_management;

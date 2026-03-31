@@ -1,0 +1,6 @@
+DELIMITER $$
+CREATE PROCEDURE add_event(IN name VARCHAR(100))
+BEGIN
+INSERT INTO events(event_name) VALUES(name);
+END $$
+DELIMITER ;

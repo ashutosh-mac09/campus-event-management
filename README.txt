@@ -1,0 +1,1 @@
+Run SQL files in order. Then open frontend.
